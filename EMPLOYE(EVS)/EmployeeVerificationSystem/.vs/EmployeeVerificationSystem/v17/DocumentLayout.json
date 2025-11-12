@@ -1,0 +1,858 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\helpers\\firebaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:helpers\\firebaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA3492F3-3F7A-40D5-97B2-EF32FB3AD973}|..\\EmployeeVerificationSystemInfraLayer\\EmployeeVerificationSystemInfraLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsysteminfralayer\\firestoreprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA3492F3-3F7A-40D5-97B2-EF32FB3AD973}|..\\EmployeeVerificationSystemInfraLayer\\EmployeeVerificationSystemInfraLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsysteminfralayer\\repositories\\verificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA3492F3-3F7A-40D5-97B2-EF32FB3AD973}|..\\EmployeeVerificationSystemInfraLayer\\EmployeeVerificationSystemInfraLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsysteminfralayer\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA3492F3-3F7A-40D5-97B2-EF32FB3AD973}|..\\EmployeeVerificationSystemInfraLayer\\EmployeeVerificationSystemInfraLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsysteminfralayer\\repositories\\notificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA3492F3-3F7A-40D5-97B2-EF32FB3AD973}|..\\EmployeeVerificationSystemInfraLayer\\EmployeeVerificationSystemInfraLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsysteminfralayer\\repositories\\treasuryemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA3492F3-3F7A-40D5-97B2-EF32FB3AD973}|..\\EmployeeVerificationSystemInfraLayer\\EmployeeVerificationSystemInfraLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsysteminfralayer\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA3492F3-3F7A-40D5-97B2-EF32FB3AD973}|..\\EmployeeVerificationSystemInfraLayer\\EmployeeVerificationSystemInfraLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsysteminfralayer\\repositories\\applicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA3492F3-3F7A-40D5-97B2-EF32FB3AD973}|..\\EmployeeVerificationSystemInfraLayer\\EmployeeVerificationSystemInfraLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsysteminfralayer\\repositories\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1FF7299-9A7C-4698-A485-DD4C0E713E08}|..\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemcore\\interfaces\\iverificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1FF7299-9A7C-4698-A485-DD4C0E713E08}|..\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemcore\\interfaces\\inotificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1FF7299-9A7C-4698-A485-DD4C0E713E08}|..\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemcore\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1FF7299-9A7C-4698-A485-DD4C0E713E08}|..\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemcore\\interfaces\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1FF7299-9A7C-4698-A485-DD4C0E713E08}|..\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemcore\\interfaces\\iapplicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1FF7299-9A7C-4698-A485-DD4C0E713E08}|..\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemcore\\interfaces\\iadminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5471491A-1C82-40E7-A709-7AA4C3F1C488}|..\\EmployeeVerificationSystemApplicationLayer\\EmployeeVerificationSystemApplicationLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemapplicationlayer\\services\\verificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5471491A-1C82-40E7-A709-7AA4C3F1C488}|..\\EmployeeVerificationSystemApplicationLayer\\EmployeeVerificationSystemApplicationLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemapplicationlayer\\services\\treasuryemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5471491A-1C82-40E7-A709-7AA4C3F1C488}|..\\EmployeeVerificationSystemApplicationLayer\\EmployeeVerificationSystemApplicationLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemapplicationlayer\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5471491A-1C82-40E7-A709-7AA4C3F1C488}|..\\EmployeeVerificationSystemApplicationLayer\\EmployeeVerificationSystemApplicationLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemapplicationlayer\\services\\maintenanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5471491A-1C82-40E7-A709-7AA4C3F1C488}|..\\EmployeeVerificationSystemApplicationLayer\\EmployeeVerificationSystemApplicationLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemapplicationlayer\\services\\employeesyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5471491A-1C82-40E7-A709-7AA4C3F1C488}|..\\EmployeeVerificationSystemApplicationLayer\\EmployeeVerificationSystemApplicationLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemapplicationlayer\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5471491A-1C82-40E7-A709-7AA4C3F1C488}|..\\EmployeeVerificationSystemApplicationLayer\\EmployeeVerificationSystemApplicationLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemapplicationlayer\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5471491A-1C82-40E7-A709-7AA4C3F1C488}|..\\EmployeeVerificationSystemApplicationLayer\\EmployeeVerificationSystemApplicationLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemapplicationlayer\\services\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5471491A-1C82-40E7-A709-7AA4C3F1C488}|..\\EmployeeVerificationSystemApplicationLayer\\EmployeeVerificationSystemApplicationLayer.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemapplicationlayer\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\controllers\\verificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:controllers\\verificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\controllers\\maintenancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:controllers\\maintenancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\controllers\\capturecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:controllers\\capturecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\controllers\\applicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:controllers\\applicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\backgroundjobs\\ghostemployeemonitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:backgroundjobs\\ghostemployeemonitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\backgroundjobs\\firestorecleanupjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:backgroundjobs\\firestorecleanupjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1FF7299-9A7C-4698-A485-DD4C0E713E08}|..\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemcore\\entities\\employeestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1FF7299-9A7C-4698-A485-DD4C0E713E08}|..\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemcore\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1FF7299-9A7C-4698-A485-DD4C0E713E08}|..\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemcore\\entities\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\views\\admin\\syncemployees.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:views\\admin\\syncemployees.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\firebasekeys\\evs-firebaseo-firebase-adminsdk-fbsvc-2f42800756.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:firebasekeys\\evs-firebaseo-firebase-adminsdk-fbsvc-2f42800756.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\views\\application\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:views\\application\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\views\\application\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:views\\application\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\views\\admin\\manage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:views\\admin\\manage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\views\\admin\\employeereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:views\\admin\\employeereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1FF7299-9A7C-4698-A485-DD4C0E713E08}|..\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemcore\\entities\\verificationrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1FF7299-9A7C-4698-A485-DD4C0E713E08}|..\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemcore\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1FF7299-9A7C-4698-A485-DD4C0E713E08}|..\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystemcore\\entities\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|c:\\users\\siyab\\onedrive\\desktop\\employe(evs)\\employeeverificationsystem\\views\\shared\\_authlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BD15394-92C1-4C14-9211-DD53B040E588}|EmployeeVerificationSystem.csproj|solutionrelative:views\\shared\\_authlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FirestoreProvider.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\FirestoreProvider.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemInfraLayer\\FirestoreProvider.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\FirestoreProvider.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemInfraLayer\\FirestoreProvider.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAUwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T01:10:37.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VerificationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\Repositories\\VerificationRepository.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemInfraLayer\\Repositories\\VerificationRepository.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\Repositories\\VerificationRepository.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemInfraLayer\\Repositories\\VerificationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T01:05:59.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NotificationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\Repositories\\NotificationRepository.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemInfraLayer\\Repositories\\NotificationRepository.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\Repositories\\NotificationRepository.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemInfraLayer\\Repositories\\NotificationRepository.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAmwKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T01:05:45.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TreasuryEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\Repositories\\TreasuryEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemInfraLayer\\Repositories\\TreasuryEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\Repositories\\TreasuryEmployeeRepository.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemInfraLayer\\Repositories\\TreasuryEmployeeRepository.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAmwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T01:52:21.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FirebaseInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Helpers\\FirebaseInitializer.cs",
+              "RelativeDocumentMoniker": "Helpers\\FirebaseInitializer.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Helpers\\FirebaseInitializer.cs",
+              "RelativeToolTip": "Helpers\\FirebaseInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:59:24.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\Repositories\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemInfraLayer\\Repositories\\AuthRepository.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\Repositories\\AuthRepository.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemInfraLayer\\Repositories\\AuthRepository.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T17:02:29.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemInfraLayer\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemInfraLayer\\Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAmwKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T23:54:35.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\Repositories\\ApplicationRepository.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemInfraLayer\\Repositories\\ApplicationRepository.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\Repositories\\ApplicationRepository.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemInfraLayer\\Repositories\\ApplicationRepository.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAmwKUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:06:57.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminRepository.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\Repositories\\AdminRepository.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemInfraLayer\\Repositories\\AdminRepository.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemInfraLayer\\Repositories\\AdminRepository.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemInfraLayer\\Repositories\\AdminRepository.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAmwK8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T20:52:35.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IVerificationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Interfaces\\IVerificationRepository.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemCore\\Interfaces\\IVerificationRepository.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Interfaces\\IVerificationRepository.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemCore\\Interfaces\\IVerificationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T01:01:06.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "INotificationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Interfaces\\INotificationRepository.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemCore\\Interfaces\\INotificationRepository.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Interfaces\\INotificationRepository.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemCore\\Interfaces\\INotificationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T01:01:04.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IApplicationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Interfaces\\IApplicationRepository.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemCore\\Interfaces\\IApplicationRepository.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Interfaces\\IApplicationRepository.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemCore\\Interfaces\\IApplicationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:07:44.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IAdminRepository.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Interfaces\\IAdminRepository.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemCore\\Interfaces\\IAdminRepository.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Interfaces\\IAdminRepository.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemCore\\Interfaces\\IAdminRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T01:00:49.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "VerificationService.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\VerificationService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\VerificationService.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\VerificationService.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\VerificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T00:59:29.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Interfaces\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemCore\\Interfaces\\IAuthRepository.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Interfaces\\IAuthRepository.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemCore\\Interfaces\\IAuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:59:53.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemCore\\Interfaces\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemCore\\Interfaces\\IEmployeeRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwCsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T23:53:38.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\NotificationService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\NotificationService.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\NotificationService.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\NotificationService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAmwGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T18:20:40.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MaintenanceService.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\MaintenanceService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\MaintenanceService.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\MaintenanceService.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\MaintenanceService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAcwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T00:56:46.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAmwJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T00:00:54.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\AuthService.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\AuthService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T11:30:11.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TreasuryEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\TreasuryEmployeeService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\TreasuryEmployeeService.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\TreasuryEmployeeService.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\TreasuryEmployeeService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAmwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T18:07:52.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ApplicationService.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\ApplicationService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\ApplicationService.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\ApplicationService.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\ApplicationService.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAmwHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T01:50:13.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\AdminService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\AdminService.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\AdminService.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\AdminService.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAmwHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T00:01:08.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmployeeSyncService.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\EmployeeSyncService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\EmployeeSyncService.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemApplicationLayer\\Services\\EmployeeSyncService.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemApplicationLayer\\Services\\EmployeeSyncService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T00:01:33.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "VerificationController.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\VerificationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VerificationController.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\VerificationController.cs",
+              "RelativeToolTip": "Controllers\\VerificationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T01:29:34.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "NotificationController.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\NotificationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\NotificationController.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\NotificationController.cs",
+              "RelativeToolTip": "Controllers\\NotificationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T01:05:14.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MaintenanceController.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\MaintenanceController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MaintenanceController.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\MaintenanceController.cs",
+              "RelativeToolTip": "Controllers\\MaintenanceController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T01:27:51.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T00:00:34.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CaptureController.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\CaptureController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CaptureController.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\CaptureController.cs",
+              "RelativeToolTip": "Controllers\\CaptureController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T01:24:00.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAmwKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T11:27:42.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ApplicationController.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\ApplicationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ApplicationController.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\ApplicationController.cs",
+              "RelativeToolTip": "Controllers\\ApplicationController.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAmwM0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T01:05:49.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T00:05:20.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GhostEmployeeMonitor.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\BackgroundJobs\\GhostEmployeeMonitor.cs",
+              "RelativeDocumentMoniker": "BackgroundJobs\\GhostEmployeeMonitor.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\BackgroundJobs\\GhostEmployeeMonitor.cs",
+              "RelativeToolTip": "BackgroundJobs\\GhostEmployeeMonitor.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAmwHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T22:17:22.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FirestoreCleanupJob.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\BackgroundJobs\\FirestoreCleanupJob.cs",
+              "RelativeDocumentMoniker": "BackgroundJobs\\FirestoreCleanupJob.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\BackgroundJobs\\FirestoreCleanupJob.cs",
+              "RelativeToolTip": "BackgroundJobs\\FirestoreCleanupJob.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T22:28:32.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAmwMkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T21:02:25.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAAAKkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T22:59:35.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EmployeeStatus.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Entities\\EmployeeStatus.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemCore\\Entities\\EmployeeStatus.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Entities\\EmployeeStatus.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemCore\\Entities\\EmployeeStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T02:23:43.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Application.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Entities\\Application.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemCore\\Entities\\Application.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Entities\\Application.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemCore\\Entities\\Application.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T01:49:04.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemCore\\Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Entities\\Employee.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemCore\\Entities\\Employee.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAIA7wEIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T23:52:54.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "SyncEmployees.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Admin\\SyncEmployees.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\SyncEmployees.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Admin\\SyncEmployees.cshtml",
+              "RelativeToolTip": "Views\\Admin\\SyncEmployees.cshtml",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T21:00:56.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-03T16:33:14.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "evs-firebaseo-firebase-adminsdk-fbsvc-2f42800756.json",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\FirebaseKeys\\evs-firebaseo-firebase-adminsdk-fbsvc-2f42800756.json",
+              "RelativeDocumentMoniker": "FirebaseKeys\\evs-firebaseo-firebase-adminsdk-fbsvc-2f42800756.json",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\FirebaseKeys\\evs-firebaseo-firebase-adminsdk-fbsvc-2f42800756.json",
+              "RelativeToolTip": "FirebaseKeys\\evs-firebaseo-firebase-adminsdk-fbsvc-2f42800756.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-03T16:28:10.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Application\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Application\\Index.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Application\\Index.cshtml",
+              "RelativeToolTip": "Views\\Application\\Index.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T02:04:53.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Application\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Application\\Details.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Application\\Details.cshtml",
+              "RelativeToolTip": "Views\\Application\\Details.cshtml",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAAALoAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T17:01:19.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Manage.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Admin\\Manage.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Manage.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Admin\\Manage.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Manage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T11:28:49.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "EmployeeReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Admin\\EmployeeReport.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\EmployeeReport.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Admin\\EmployeeReport.cshtml",
+              "RelativeToolTip": "Views\\Admin\\EmployeeReport.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T11:28:46.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Admin\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Create.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Admin\\Create.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T11:28:32.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T18:01:57.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "VerificationRecord.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Entities\\VerificationRecord.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemCore\\Entities\\VerificationRecord.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Entities\\VerificationRecord.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemCore\\Entities\\VerificationRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T02:23:39.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Entities\\Admin.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemCore\\Entities\\Admin.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Entities\\Admin.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemCore\\Entities\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T11:13:08.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Entities\\Notification.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeVerificationSystemCore\\Entities\\Notification.cs",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\Entities\\Notification.cs",
+              "RelativeToolTip": "..\\EmployeeVerificationSystemCore\\Entities\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T11:13:33.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "_AuthLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Shared\\_AuthLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_AuthLayout.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystem\\Views\\Shared\\_AuthLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_AuthLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T17:02:12.455Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

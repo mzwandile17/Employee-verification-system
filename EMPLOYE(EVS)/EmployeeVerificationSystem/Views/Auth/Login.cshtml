@@ -1,0 +1,118 @@
+﻿@{
+    ViewData["Title"] = "Admin Login";
+    Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+
+<div class="login-container">
+    <!-- Left Side (Login Form) -->
+    <div class="left-panel">
+        <div class="login-box">
+            <div class="avatar text-center mb-3">
+                <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="User Icon" width="80" />
+            </div>
+
+            <h4 class="text-center mb-4">Admin Login</h4>
+
+            <!-- Display error messages -->
+            @if (ViewBag.Error != null)
+            {
+                <div class="alert alert-danger">
+                    <i class="bi bi-exclamation-triangle-fill"></i> @ViewBag.Error
+                </div>
+            }
+
+            <form method="post" asp-controller="Auth" asp-action="Login" novalidate>
+                <div class="form-group mb-3">
+                    <label for="email">Username:</label>
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-person"></i></span>
+                        <input type="email" name="email" id="email" class="form-control" placeholder="Enter your email" required />
+                    </div>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label for="password">Password:</label>
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-lock"></i></span>
+                        <input type="password" name="password" id="password" class="form-control" placeholder="Enter your password" required />
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <!-- Link now points to RecoverPassword view -->
+                    <a asp-controller="Auth" asp-action="RecoverPassword" class="forgot-password">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="btn-login btn btn-primary w-100">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Right Side (Logo / Branding) -->
+    <div class="right-panel d-flex flex-column align-items-center justify-content-center">
+        <img src="https://cdn-icons-png.flaticon.com/512/2736/2736403.png" alt="EVS Icon" width="120" class="mb-3" />
+        <h1>EVS</h1>
+    </div>
+</div>
+
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background-color: #f0f4fa;
+    }
+
+    .login-container {
+        display: flex;
+        height: 100vh;
+    }
+
+    .left-panel {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #ffffff;
+    }
+
+    .login-box {
+        width: 100%;
+        max-width: 400px;
+        padding: 30px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        border-radius: 10px;
+        background-color: #ffffff;
+    }
+
+    .right-panel {
+        flex: 1;
+        background-color: #5ea8c4;
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .btn-login {
+        padding: 10px;
+        font-size: 1rem;
+        border-radius: 5px;
+    }
+
+    .forgot-password {
+        font-size: 0.9rem;
+        color: #5ea8c4;
+        text-decoration: underline;
+    }
+
+    .alert-danger {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 0.95rem;
+    }
+
+    .avatar img {
+        border-radius: 50%;
+    }
+</style>

@@ -1,0 +1,134 @@
+﻿@model IEnumerable<EmployeeVerificationSystemCore.Entities.Application>
+@using EmployeeVerificationSystemCore.Entities
+
+@{
+    var employees = ViewBag.Employees as Dictionary<string, Employee>;
+    ViewData["Title"] = "Pending & Not Started Applications";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+    body {
+        background-color: #f0f8ff;
+    }
+
+    .app-card {
+        transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        border-radius: 20px;
+        background-color: #ffffff;
+    }
+
+        .app-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+    .emp-photo, .photo-fallback {
+        height: 220px;
+        object-fit: cover;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+        width: 100%;
+        cursor: pointer;
+        background-color: #e3f2fd;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+        .photo-fallback i {
+            font-size: 3rem;
+            color: #0d6efd;
+        }
+
+    .status-badge {
+        font-size: 0.8rem;
+        padding: 5px 10px;
+        border-radius: 10px;
+    }
+
+    .badge-pending {
+        background-color: #ffc107;
+        color: #212529;
+    }
+
+    .badge-notstarted {
+        background-color: #6c757d;
+        color: white;
+    }
+
+    .card-body h5 {
+        font-size: 1.1rem;
+    }
+
+    .card-body p {
+        margin-bottom: 0.5rem;
+    }
+</style>
+
+<div class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3 class="fw-bold text-primary">
+            <i class="bi bi-person-badge"></i> Pending & Not Started Applications
+        </h3>
+        <span class="text-muted">@Model.Count() total</span>
+    </div>
+
+    <div class="row g-4">
+        @foreach (var app in Model)
+        {
+            var emp = employees.ContainsKey(app.EmployeeId) ? employees[app.EmployeeId] : null;
+            if (emp != null)
+            {
+                <div class="col-md-4 col-lg-3">
+                    <div class="card app-card border-0 shadow-sm h-100">
+                        @* Keep ReferencePhoto exactly as before *@
+                        @if (!string.IsNullOrEmpty(emp.ReferencePhoto))
+                        {
+                            <img src="@emp.ReferencePhoto" alt="Employee Photo" class="emp-photo"
+                                 onclick="location.href='@Url.Action("Capture", "Capture", new { id = emp.EmployeeId })'"
+                                 title="Click to recapture photo" />
+                        }
+                        else
+                        {
+                            <div class="photo-fallback"
+                                 onclick="location.href='@Url.Action("Capture", "Capture", new { id = emp.EmployeeId })'"
+                                 title="Click to capture photo">
+                                <i class="bi bi-camera"></i>
+                            </div>
+                        }
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title mb-1 fw-semibold">@emp.FirstName @emp.LastName</h5>
+                            <p class="text-muted small mb-2">@emp.Department</p>
+
+                            @* Different badge colors for Pending and NotStarted *@
+                            @if (app.Status == EmployeeStatus.Pending)
+                            {
+                                <span class="badge badge-pending status-badge">@app.Status</span>
+                            }
+                            else if (app.Status == EmployeeStatus.NotStarted)
+                            {
+                                <span class="badge badge-notstarted status-badge">@app.Status</span>
+                            }
+
+                            <hr />
+                            <a asp-action="Details" asp-route-id="@app.ApplicationId" class="btn btn-outline-primary w-100">
+                                <i class="bi bi-eye"></i> View Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info mt-4 text-center rounded-3">
+            <i class="bi bi-info-circle"></i> No pending or not started applications at the moment.
+        </div>
+    }
+</div>

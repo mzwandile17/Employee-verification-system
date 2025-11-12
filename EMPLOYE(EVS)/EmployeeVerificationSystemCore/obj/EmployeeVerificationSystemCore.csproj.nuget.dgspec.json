@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj",
+        "projectName": "EmployeeVerificationSystemCore",
+        "projectPath": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\EmployeeVerificationSystemCore.csproj",
+        "packagesPath": "C:\\Users\\siyab\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\siyab\\OneDrive\\Desktop\\EMPLOYE(EVS)\\EmployeeVerificationSystemCore\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\siyab\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "FirebaseAdmin": {
+              "target": "Package",
+              "version": "[3.4.0, )"
+            },
+            "Google.Apis.Auth": {
+              "target": "Package",
+              "version": "[1.71.0, )"
+            },
+            "Google.Apis.Core": {
+              "target": "Package",
+              "version": "[1.71.0, )"
+            },
+            "Google.Cloud.Firestore": {
+              "target": "Package",
+              "version": "[3.10.0, )"
+            },
+            "Google.Cloud.Storage.V1": {
+              "target": "Package",
+              "version": "[4.13.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,269 @@
+﻿@model IEnumerable<EmployeeVerificationSystemCore.Entities.Employee>
+@using EmployeeVerificationSystemCore.Entities
+
+@{
+    ViewData["Title"] = "Dashboard";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+
+<!-- Page Title -->
+<h2 class="mb-4 text-primary fw-bold">Welcome, @ViewBag.AdminRole</h2>
+
+<!-- Summary Cards -->
+<div class="d-flex flex-wrap mb-4 g-3 justify-content-between">
+    <div class="stat-card text-center flex-fill mx-1" style="background-color:#F3E5F5; min-height:150px; max-width:18%;">
+        <h3 class="fw-bold text-purple">@ViewBag.NotStartedCount</h3>
+        <p class="text-secondary">Not Started</p>
+    </div>
+    <div class="stat-card text-center flex-fill mx-1" style="background-color:#E3F2FD; min-height:150px; max-width:18%;">
+        <h3 class="fw-bold text-primary">@ViewBag.UnverifiedCount</h3>
+        <p class="text-secondary">Unverified Employees</p>
+    </div>
+    <div class="stat-card text-center flex-fill mx-1" style="background-color:#E8F5E9; min-height:150px; max-width:18%;">
+        <h3 class="fw-bold text-success">@ViewBag.VerifiedCount</h3>
+        <p class="text-secondary">Verified Employees</p>
+    </div>
+    <div class="stat-card text-center flex-fill mx-1" style="background-color:#FFEBEE; min-height:150px; max-width:18%;">
+        <h3 class="fw-bold text-danger">@ViewBag.RejectedCount</h3>
+        <p class="text-secondary">Rejected Employees</p>
+    </div>
+    <div class="stat-card text-center flex-fill mx-1" style="background-color:#FFF3E0; min-height:150px; max-width:18%;">
+        <h3 class="fw-bold text-warning">@ViewBag.GhostCount</h3>
+        <p class="text-secondary">Ghost Employees</p>
+    </div>
+</div>
+
+<!-- Charts Section -->
+<div class="row mb-5 g-3">
+    <div class="col-md-6">
+        <div class="card shadow-sm border-0 p-3">
+            <h5 class="fw-bold text-primary mb-3">Employee Status Overview</h5>
+            <canvas id="statusChart" height="150"></canvas>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card shadow-sm border-0 p-3">
+            <h5 class="fw-bold text-primary mb-3">Monthly Employee Trends</h5>
+            <canvas id="lineChart" height="150"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Clear Firestore Data Button -->
+<form asp-controller="Maintenance" asp-action="ClearFirestoreData" method="post" class="mb-4">
+    <button type="submit"
+            class="btn btn-danger"
+            onclick="return confirm('⚠️ This will delete all employee and application data! Are you sure?');"
+    @(ViewBag.CanClear ? "" : "disabled")
+            title="@(ViewBag.CanClear ? "" : "Available after next cleanup time")">
+        🧹 Clear All Data
+    </button>
+</form>
+
+<!-- Employee List -->
+<div class="card shadow-sm border-0">
+    <div class="card-header bg-primary text-white d-flex align-items-center justify-content-between">
+        <h5 class="mb-0">Employee List</h5>
+
+        <!-- Search Form -->
+        <form asp-controller="Admin" asp-action="Dashboard" method="get" class="mb-3">
+            <div class="input-group">
+                <input type="text" name="searchQuery" class="form-control" placeholder="Search employees..."
+                       value="@ViewBag.SearchQuery" />
+                <button type="submit" class="btn btn-primary">Search</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="card-body table-responsive">
+        <table class="table table-hover align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th>Photo</th>
+                    <th>Work ID</th>
+                    <th>Name</th>
+                    <th>ID Number</th>
+                    <th>Status</th>
+                    <th>Race</th>
+                    <th>Department</th>
+                    <th>Position</th>
+                    <th>Last Sync</th>
+                    <th>Capture</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var emp in Model)
+                {
+                    <tr>
+                        <td class="text-center">
+                            @if (!string.IsNullOrEmpty(emp.ReferencePhoto))
+                            {
+                                <img src="@emp.ReferencePhoto" alt="Employee Photo" class="rounded-circle border employee-photo" />
+                            }
+                            else
+                            {
+                                <div class="d-flex align-items-center justify-content-center bg-light rounded-circle border" style="width:50px; height:50px;">
+                                    <i class="bi bi-person text-muted" style="font-size:1.5rem;"></i>
+                                </div>
+                            }
+                        </td>
+                        <td>@emp.WorkId</td>
+                        <td>@emp.FirstName @emp.LastName</td>
+                        <td>@emp.IdNumber</td>
+                        <td>
+                            <span class="badge bg-@(emp.Status == "Verified" ? "success" :
+                                                emp.Status == "Rejected" ? "danger" :
+                                                emp.Status == "Ghost" ? "warning" :
+                                                emp.Status == "NotStarted" ? "secondary" : "secondary")">
+                                @emp.Status
+                            </span>
+                        </td>
+                        <td>@emp.Race</td>
+                        <td>@emp.Department</td>
+                        <td>@emp.Position</td>
+                        <td>
+                            @(emp.LastSyncedAt != null
+                                ? emp.LastSyncedAt.ToDateTime().ToLocalTime().ToString("yyyy-MM-dd HH:mm")
+                                : "-")
+                        </td>
+                        <td>
+                            <a asp-controller="Capture" asp-action="Capture" asp-route-id="@emp.EmployeeId"
+                               class="btn btn-sm btn-outline-primary">
+                                <i class="bi bi-eye"></i> View
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Chart.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    // Pie Chart (Status Overview)
+    const ctx1 = document.getElementById('statusChart').getContext('2d');
+    new Chart(ctx1, {
+        type: 'doughnut',
+        data: {
+            labels: ['Not Started', 'Unverified', 'Verified', 'Rejected', 'Ghost'],
+            datasets: [{
+                data: [
+    @ViewBag.NotStartedCount,
+    @ViewBag.UnverifiedCount,
+    @ViewBag.VerifiedCount,
+    @ViewBag.RejectedCount,
+    @ViewBag.GhostCount
+                    ],
+                backgroundColor: ['#CE93D8', '#64B5F6', '#81C784', '#E57373', '#FFB74D'],
+                borderWidth: 1
+            }]
+        },
+        options: {
+            plugins: {
+                legend: { position: 'bottom', labels: { boxWidth: 12, padding: 15 } }
+            },
+            maintainAspectRatio: false
+        }
+    });
+
+    // Line Chart (Monthly Trends)
+    const ctx2 = document.getElementById('lineChart').getContext('2d');
+    new Chart(ctx2, {
+        type: 'line',
+        data: {
+            labels: ['May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct'],
+            datasets: [
+                {
+                    label: 'Verified',
+                    data: Array(6).fill(@ViewBag.VerifiedCount),
+                    borderColor: '#4CAF50',
+                    backgroundColor: 'rgba(76,175,80,0.2)',
+                    fill: true,
+                    tension: 0.3,
+                    pointRadius: 4
+                },
+                {
+                    label: 'Unverified',
+                    data: Array(6).fill(@ViewBag.UnverifiedCount),
+                    borderColor: '#FFC107',
+                    backgroundColor: 'rgba(255,193,7,0.2)',
+                    fill: true,
+                    tension: 0.3,
+                    pointRadius: 4
+                },
+                {
+                    label: 'Not Started',
+                    data: Array(6).fill(@ViewBag.NotStartedCount),
+                    borderColor: '#2196F3',
+                    backgroundColor: 'rgba(33,150,243,0.2)',
+                    fill: true,
+                    tension: 0.3,
+                    pointRadius: 4
+                },
+                {
+                    label: 'Ghost',
+                    data: Array(6).fill(@ViewBag.GhostCount),
+                    borderColor: '#F44336',
+                    backgroundColor: 'rgba(244,67,54,0.2)',
+                    fill: true,
+                    tension: 0.3,
+                    pointRadius: 4
+                }
+            ]
+        },
+        options: {
+            scales: { y: { beginAtZero: true } },
+            maintainAspectRatio: false
+        }
+    });
+</script>
+
+<style>
+    body {
+        background-color: #f8faff;
+    }
+
+    .stat-card {
+        border-radius: 16px;
+        padding: 1rem;
+        transition: transform 0.2s ease;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+    .employee-photo {
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+    }
+
+    .card-header {
+        border-top-left-radius: 12px !important;
+        border-top-right-radius: 12px !important;
+    }
+
+    canvas {
+        max-height: 180px !important;
+    }
+
+    .card-header form input {
+        border-radius: 8px;
+    }
+
+    .card-header form button {
+        border-radius: 8px;
+        font-weight: 500;
+    }
+
+    .text-purple {
+        color: #6A1B9A;
+    }
+</style>

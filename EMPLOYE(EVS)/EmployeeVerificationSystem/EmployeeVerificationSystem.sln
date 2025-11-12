@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35208.52
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EmployeeVerificationSystem", "EmployeeVerificationSystem.csproj", "{0BD15394-92C1-4C14-9211-DD53B040E588}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{FC95A928-DBF2-4AEE-9404-FB5460C9D37C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EmployeeVerificationSystemApplicationLayer", "..\EmployeeVerificationSystemApplicationLayer\EmployeeVerificationSystemApplicationLayer.csproj", "{5471491A-1C82-40E7-A709-7AA4C3F1C488}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EmployeeVerificationSystemCore", "..\EmployeeVerificationSystemCore\EmployeeVerificationSystemCore.csproj", "{B1FF7299-9A7C-4698-A485-DD4C0E713E08}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EmployeeVerificationSystemInfraLayer", "..\EmployeeVerificationSystemInfraLayer\EmployeeVerificationSystemInfraLayer.csproj", "{BA3492F3-3F7A-40D5-97B2-EF32FB3AD973}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EmployeeVerificationSystemServicelayer", "..\EmployeeVerificationSystemServicelayer\EmployeeVerificationSystemServicelayer.csproj", "{B2300E33-FD8E-49B2-BBEC-BF4B057C83D2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0BD15394-92C1-4C14-9211-DD53B040E588}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BD15394-92C1-4C14-9211-DD53B040E588}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BD15394-92C1-4C14-9211-DD53B040E588}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BD15394-92C1-4C14-9211-DD53B040E588}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5471491A-1C82-40E7-A709-7AA4C3F1C488}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5471491A-1C82-40E7-A709-7AA4C3F1C488}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5471491A-1C82-40E7-A709-7AA4C3F1C488}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5471491A-1C82-40E7-A709-7AA4C3F1C488}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1FF7299-9A7C-4698-A485-DD4C0E713E08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1FF7299-9A7C-4698-A485-DD4C0E713E08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1FF7299-9A7C-4698-A485-DD4C0E713E08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1FF7299-9A7C-4698-A485-DD4C0E713E08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA3492F3-3F7A-40D5-97B2-EF32FB3AD973}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA3492F3-3F7A-40D5-97B2-EF32FB3AD973}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA3492F3-3F7A-40D5-97B2-EF32FB3AD973}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA3492F3-3F7A-40D5-97B2-EF32FB3AD973}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2300E33-FD8E-49B2-BBEC-BF4B057C83D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2300E33-FD8E-49B2-BBEC-BF4B057C83D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2300E33-FD8E-49B2-BBEC-BF4B057C83D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2300E33-FD8E-49B2-BBEC-BF4B057C83D2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {334F532C-A5F6-4DF3-A859-E0A875779D8F}
+	EndGlobalSection
+EndGlobal
